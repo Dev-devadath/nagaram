@@ -1,0 +1,33 @@
+.custom-layer-control {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  z-index: 1000;
+  background-color: var(--primary-bg);
+  border-radius: var(--border-radius-md);
+  box-shadow: var(--shadow);
+  display: flex;
+  overflow: hidden;
+  animation: fadeIn 0.5s ease forwards;
+  animation-delay: 0.4s;
+  opacity: 0;
+}
+
+.layer-btn {
+  padding: 10px 15px;
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+  font-size: 1.1rem;
+  color: #888;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.layer-btn:hover {
+  background-color: var(--secondary-bg);
+}
+
+.layer-btn.active {
+  background-color: var(--accent-color);
+  color: white;
+}

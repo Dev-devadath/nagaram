@@ -1,0 +1,39 @@
+.activator-icon {
+  position: absolute;
+  bottom: 30px;
+  z-index: 1000;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: none;
+  background-color: var(--primary-bg);
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.5rem;
+  color: var(--text-color);
+  opacity: 0;
+  animation: scaleUp 0.5s var(--pro-ease) forwards;
+}
+
+#toolbar-activator {
+  left: 30px;
+  animation-delay: 0.2s;
+}
+
+#chatbot-activator {
+  right: 30px;
+  animation-delay: 0.3s;
+}
+
+#dashboard-activator {
+  animation-delay: 0.4s;
+}
+
+.activator-icon:hover {
+  transform: scale(1.1);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+}

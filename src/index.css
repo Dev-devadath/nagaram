@@ -1,0 +1,32 @@
+:root {
+  --primary-bg: #ffffff;
+  --secondary-bg: #f7f7f7;
+  --shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+  --border-radius-lg: 16px;
+  --border-radius-md: 12px;
+  --border-radius-sm: 8px;
+  --text-color: #333;
+  --accent-color: #007bff;
+  --danger-color: #dc3545;
+  --pro-ease: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+body,
+html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  font-family: "Inter", sans-serif;
+  overflow: hidden;
+  background-color: #eef2f5;
+}
+
+#root {
+  height: 100%;
+  width: 100%;
+}
+
+* {
+  box-sizing: border-box;
+}

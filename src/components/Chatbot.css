@@ -1,0 +1,114 @@
+.chatbot-container {
+  position: absolute;
+  bottom: 100px;
+  right: 30px;
+  width: 380px;
+  max-width: calc(100vw - 60px);
+  height: 500px;
+  max-height: calc(100vh - 130px);
+  z-index: 2000;
+  background-color: var(--primary-bg);
+  border-radius: var(--border-radius-lg);
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1),
+    opacity 0.3s ease;
+  transform-origin: bottom right;
+}
+
+.chatbot-container.hidden {
+  transform: scale(0);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.chat-header {
+  padding: 15px 20px;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.chat-header .title {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.chat-header .close-btn {
+  border: none;
+  background: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #999;
+}
+
+.chat-body {
+  flex-grow: 1;
+  padding: 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.chat-message {
+  padding: 10px 15px;
+  border-radius: var(--border-radius-lg);
+  max-width: 80%;
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+
+.user-message {
+  background-color: var(--accent-color);
+  color: white;
+  align-self: flex-end;
+  border-bottom-right-radius: 4px;
+}
+
+.ai-message {
+  background-color: var(--secondary-bg);
+  color: var(--text-color);
+  align-self: flex-start;
+  border-bottom-left-radius: 4px;
+}
+
+.loading-indicator {
+  align-self: flex-start;
+  display: flex;
+  gap: 5px;
+  padding: 10px 15px;
+}
+
+.loading-indicator span {
+  width: 8px;
+  height: 8px;
+  background-color: #ccc;
+  border-radius: 50%;
+  animation: bounce 1.4s infinite ease-in-out both;
+}
+
+.loading-indicator span:nth-child(1) {
+  animation-delay: -0.32s;
+}
+.loading-indicator span:nth-child(2) {
+  animation-delay: -0.16s;
+}
+
+.chat-input-area {
+  border-top: 1px solid #eee;
+  padding: 15px;
+}
+
+#chat-input {
+  width: 100%;
+  border: none;
+  background-color: var(--secondary-bg);
+  padding: 12px 15px;
+  border-radius: var(--border-radius-md);
+  outline: none;
+  box-sizing: border-box;
+  font-size: 1rem;
+}
