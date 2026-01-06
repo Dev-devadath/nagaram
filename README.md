@@ -11,6 +11,8 @@ A React-based urban planning analysis tool that integrates AI-powered analysis w
 - OpenStreetMap feature extraction
 - Real-time chatbot assistant
 
+<img width="1916" height="914" alt="image" src="https://github.com/user-attachments/assets/cb757031-56f5-46fe-910d-a4905c5795a4" />
+
 ## Setup
 
 1. Install dependencies:
